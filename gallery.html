@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery – Elevate Training</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      content: [],
+      theme: {
+        extend: {
+          colors: {
+            'ball-orange': '#ff6200',
+          },
+          fontFamily: {
+            bebas: ['"Bebas Neue"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+  <!-- Lightbox2 for click-to-zoom -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+
+  <!-- AOS – scroll reveal animations -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-900 min-h-screen">
+
+  <!-- Back button -->
+  <div class="position-fixed top-4 start-4 z-50">
+    <a href="index.html" class="btn btn-outline-dark rounded-pill px-4 py-2 shadow-lg">
+      ← Back to Home
+    </a>
+  </div>
+
+  <div class="container mx-auto px-4 py-16 md:py-24">
+    <h1 class="text-center text-5xl md:text-7xl font-bebas mb-6 text-ball-orange" data-aos="fade-down">
+      Tanzania Camp
+    </h1>
+    <p class="text-center text-xl md:text-2xl text-gray-600 mb-12 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+      Capturing the passion, sweat, energy, and triumphs of our training journey.
+    </p>
+
+    <!-- Creative Masonry Gallery -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" data-aos="fade-up">
+      
+      <!-- Example Image Block - Duplicate & change src + alt + title -->
+      <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+        <img src="images/1000086424.jpg" alt="Team training session" 
+             class="w-full h-auto object-cover aspect-[4/5] transition-transform duration-700 group-hover:scale-110" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+          <!-- <p class="text-white text-lg font-medium drop-shadow-lg">Intense team drills</p> -->
+        </div>
+        <a href="images/1000086424.jpg" data-lightbox="gallery" data-title="Elevate Training – energy rising" class="absolute inset-0"></a>
+      </div>
+
+    <!--  <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+        <img src="images/IMG-20260318-WA0017.jpg" alt="Coach Michele" 
+             class="w-full h-auto object-cover aspect-square transition-transform duration-700 group-hover:scale-110" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+          <p class="text-white text-lg font-medium drop-shadow-lg">Coach Michèle leading the session</p> 
+        </div>
+        <a href="images/IMG-20260318-WA0017.jpg" data-lightbox="gallery" data-title="Coach Michèle leading the session" class="absolute inset-0"></a>
+      </div>
+
+      <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+        <img src="images/IMG-20260318-WA0016.jpg" alt="Player focus" 
+             class="w-full h-auto object-cover aspect-[5/4] transition-transform duration-700 group-hover:scale-110" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+           <p class="text-white text-lg font-medium drop-shadow-lg">Full focus and determination</p> 
+        </div>
+        <a href="images/IMG-20260318-WA0016.jpg" data-lightbox="gallery" data-title="Elevate Training" class="absolute inset-0"></a>
+      </div>-->
+
+      <!-- Add 12–17 more blocks here (total 15–20) -->
+      <!-- Just copy the <div class="group ..."> block and change the image names -->
+
+      <!-- Placeholder for more images - replace with your real ones -->
+      
+      <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+        <img src="images/IMG-20260408-WA0028.jpg" alt="Description" 
+             class="w-full h-auto object-cover aspect-[4/5] transition-transform duration-700 group-hover:scale-110" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+        <!--  <p class="text-white text-lg font-medium drop-shadow-lg">Short caption</p> -->
+        </div>
+        <a href="images/IMG-20260408-WA0028.jpg" data-lightbox="gallery" data-title="Title for lightbox" class="absolute inset-0"></a>
+      </div>
+      <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+        <img src="images/IMG-20260207-WA0035.jpg" alt="Description" 
+             class="w-full h-auto object-cover aspect-[4/5] transition-transform duration-700 group-hover:scale-110" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+        <!--  <p class="text-white text-lg font-medium drop-shadow-lg">Short caption</p> -->
+        </div>
+        <a href="images/IMG-20260207-WA0035.jpg" data-lightbox="gallery" data-title="Title for lightbox" class="absolute inset-0"></a>
+      </div>
+      <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+        <img src="images/IMG-20260318-WA0010.jpg" alt="Description" 
+             class="w-full h-auto object-cover aspect-[4/5] transition-transform duration-700 group-hover:scale-110" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+        <!--  <p class="text-white text-lg font-medium drop-shadow-lg">Short caption</p> -->
+        </div>
+        <a href="images/IMG-20260318-WA0010.jpg" data-lightbox="gallery" data-title="Title for lightbox" class="absolute inset-0"></a>
+      </div>
+      <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+        <img src="images/IMG-20260408-WA0027.jpg" alt="Description" 
+             class="w-full h-auto object-cover aspect-[4/5] transition-transform duration-700 group-hover:scale-110" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+        <!--  <p class="text-white text-lg font-medium drop-shadow-lg">Short caption</p> -->
+        </div>
+        <a href="images/IMG-20260408-WA0027.jpg" data-lightbox="gallery" data-title="Title for lightbox" class="absolute inset-0"></a>
+      </div>
+      <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+        <img src="images/IMG-20260408-WA0031.jpg" alt="Description" 
+             class="w-full h-auto object-cover aspect-[4/5] transition-transform duration-700 group-hover:scale-110" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+        <!--  <p class="text-white text-lg font-medium drop-shadow-lg">Short caption</p> -->
+        </div>
+        <a href="images/IMG-20260408-WA0031.jpg" data-lightbox="gallery" data-title="Title for lightbox" class="absolute inset-0"></a>
+      </div>
+      <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+        <img src="images/IMG-20260318-WA0018.jpg" alt="Description" 
+             class="w-full h-auto object-cover aspect-[4/5] transition-transform duration-700 group-hover:scale-110" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+        <!--  <p class="text-white text-lg font-medium drop-shadow-lg">Short caption</p> -->
+        </div>
+        <a href="images/IMG-20260318-WA0018.jpg" data-lightbox="gallery" data-title="Title for lightbox" class="absolute inset-0"></a>
+      </div>
+      <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+        <img src="images/IMG-20260318-WA0014.jpg" alt="Description" 
+             class="w-full h-auto object-cover aspect-[4/5] transition-transform duration-700 group-hover:scale-110" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+        <!--  <p class="text-white text-lg font-medium drop-shadow-lg">Short caption</p> -->
+        </div>
+        <a href="images/IMG-20260318-WA0014.jpg" data-lightbox="gallery" data-title="Title for lightbox" class="absolute inset-0"></a>
+      </div>
+      <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+        <img src="images/IMG-20260318-WA0017.jpg" alt="Description" 
+             class="w-full h-auto object-cover aspect-[4/5] transition-transform duration-700 group-hover:scale-110" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+        <!--  <p class="text-white text-lg font-medium drop-shadow-lg">Short caption</p> -->
+        </div>
+        <a href="images/IMG-20260318-WA0017.jpg" data-lightbox="gallery" data-title="Title for lightbox" class="absolute inset-0"></a>
+      </div>
+      <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+        <img src="images/IMG-20260318-WA0011.jpg" alt="Description" 
+             class="w-full h-auto object-cover aspect-[4/5] transition-transform duration-700 group-hover:scale-110" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+        <!--  <p class="text-white text-lg font-medium drop-shadow-lg">Short caption</p> -->
+        </div>
+        <a href="images/IMG-20260318-WA0011.jpg" data-lightbox="gallery" data-title="Title for lightbox" class="absolute inset-0"></a>
+      </div>
+    
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true,
+      easing: 'ease-out-quart'
+    });
+
+    // Optional: Close lightbox on escape (already handled by lightbox2)
+    lightbox.option({
+      resizeDuration: 200,
+      wrapAround: true,
+      albumLabel: "Image %1 of %2"
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+:root {
+  --ball-orange: #ff6200;
+}
+
+.font-bebas {
+  font-family: 'Bebas Neue', sans-serif;
+}
+
+/* Snap Scrolling - Reliable on all devices */
+main {
+  scroll-snap-type: y mandatory;
+  overflow-y: auto;
+  height: 100vh;
+  scroll-behavior: smooth;
+  overscroll-behavior: contain;
+}
+
+section.snap-start {
+  scroll-snap-align: start;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;           /* Good breathing room */
+}
+
+/* Headings spacing */
+h2.display-4 {
+  margin-bottom: 2rem;
+}
+
+/* Cards hover effect */
+.card, .rounded-3 {
+  transition: transform 0.3s ease;
+}
+
+.card:hover, .rounded-3:hover {
+  transform: scale(1.03);
+}
+
+/* Social icons */
+.social-float:hover {
+  transform: translateY(-6px);
+}
+
+.social-icon {
+  width: 85px;
+  height: 85px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  section.snap-start {
+    padding: 2rem 1rem;
+  }
+  .display-3 { font-size: 2.8rem; }
+  .display-4 { font-size: 2.6rem; }
+}
+
+@media (max-width: 576px) {
+  .display-3 { font-size: 2.4rem; }
+}
